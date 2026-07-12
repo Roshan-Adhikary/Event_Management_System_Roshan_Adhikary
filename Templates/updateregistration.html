@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block title %}  Update Registration {% endblock %}
+{% block content %}
+<div class="student">
+<form method="post">
+    <label for="student_id"> Student_ID</label>
+    <input type="number" id="student_id" name="student_id"  value={{registration.student_id}}> <br><br>
+    
+    <label for="event_id">Event ID:</label>
+    <input type="number" id="event_id" name="event_id" value="{{registration.event_id}}"><br><br>
+
+
+    <button type="submit"> Update Registration</button>
+
+</form>
+<div>
+{% endblock %}

@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% block title %} Registration {% endblock %}
+{% block content %}
+<h3>Registration list</h3>
+<a href="/addregistration" class="addbtn"> Add Registration</a>
+<div class="Container">
+    <div class="student-data">
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Student ID</th>
+                <th>Event ID</th>
+   
+                <th>Actions</th>
+            </tr>
+            {% for registration in registrations %}
+            <tr>
+                <td>{{registration.registration_id}}</td>
+                <td>{{registration.student_id}}</td>
+                <td>{{registration.event_id}}</td>
+                <td>
+                    <a href="/updateregistration/{{registration.registration_id}}" class="edit-btn">Edit</a>
+                    <a href="/deleteregistration/{{registration.registration_id}}" class="delete-btn" onclick="return confirm ('Are you sure?')"> Delete</a>
+                </td>
+            </tr>
+            {% endfor %}
+        </table>
+
+    </div>
+</div>
+{% endblock %}

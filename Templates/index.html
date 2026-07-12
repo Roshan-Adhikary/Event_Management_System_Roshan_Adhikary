@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<h1>Welcome to Event Management System</h1>
+
+<div class="row">
+
+<div class="col-md-4">
+<div class="card shadow">
+<div class="card-body text-center">
+<h3>Students</h3>
+<p>Manage all students.</p>
+<a href="/student" class="btn btn-primary">Open</a>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card shadow">
+<div class="card-body text-center">
+<h3>Events</h3>
+<p>Create and manage events.</p>
+<a href="/event" class="btn btn-success">Open</a>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card shadow">
+<div class="card-body text-center">
+<h3>Registration</h3>
+<p>Manage registrations.</p>
+<a href="/registration" class="btn btn-warning">Open</a>
+</div>
+</div>
+</div>
+
+</div>
+{% endblock %}

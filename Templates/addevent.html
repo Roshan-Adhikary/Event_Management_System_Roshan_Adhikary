@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% block title %} Add Event{% endblock %}
+{% block content %}
+<div class="student">
+<h2>Add Event</h2>
+    <form action="/addevent" method="post">
+ <label for="name">Event_Name:</label>
+    <input type="text" id="name" name="name" required> <br><br>
+
+    <label for="date">Event_Date:</label>
+    <input type="date" id="date" name="date" required> <br><br>
+
+    <label for="location">Location:</label>
+    <input type="text" id="location" name="location" required> <br><br>
+
+    <button type="submit"> Add Event</button>
+    </form>
+    </div>
+{% endblock %}
